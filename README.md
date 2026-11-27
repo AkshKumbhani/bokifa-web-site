@@ -48,20 +48,40 @@ An enterprise-ready, full-stack online bookstore web application featuring a cus
 
 ## 🚀 Quick Start Guide
 
-### 1. Clone & Install Dependencies
+### 1. Project Directory Structure (Fullstack Monorepo)
+
+```text
+bokifa-web-site/
+├── frontend/             # React 19 + Vite 8 frontend app
+│   ├── src/
+│   ├── public/
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+├── backend/              # Node.js + Express + MySQL API
+│   ├── config/
+│   ├── routes/
+│   ├── server.js
+│   ├── swagger_output.json
+│   └── package.json
+├── .gitignore
+├── package.json          # Root scripts to orchestrate frontend & backend
+└── README.md
+```
+
+### 2. Run the Application
+
+From the root directory:
 
 ```bash
-# Clone the repository
-git clone https://github.com/your-username/bokifa-web-site.git
-cd bokifa-web-site
+# 1. Start the React Frontend client (Runs on http://localhost:5173)
+npm run dev
 
-# Install frontend dependencies
-npm install
+# 2. In a second terminal, start the Backend API (Runs on http://localhost:5000)
+npm run server
 
-# Install backend dependencies
-cd server
-npm install
-cd ..
+# 3. Build frontend for production
+npm run build
 ```
 
 ### 2. Start Backend API Server
