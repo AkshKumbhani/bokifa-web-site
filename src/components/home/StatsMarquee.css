@@ -1,0 +1,41 @@
+/* ===== STATS MARQUEE ===== */
+.bk-marquee {
+  background: #fff;
+  border-top: 1px solid #efefef;
+  border-bottom: 1px solid #efefef;
+  overflow: hidden;
+  padding: 14px 0;
+}
+
+.bk-marquee-track {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  animation: bk-scroll 30s linear infinite;
+  width: max-content;
+}
+
+.bk-marquee-track:hover { animation-play-state: paused; }
+
+@keyframes bk-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.bk-marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 16px;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.bk-stat-val {
+  color: #027a36;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.bk-star { color: #027a36; font-size: 12px; margin-left: 6px; }

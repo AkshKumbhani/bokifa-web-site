@@ -1,0 +1,399 @@
+/* ===== SHOP PAGE ===== */
+.shop-page {
+  background: #ffffff;
+  padding-bottom: 60px;
+}
+
+/* White Hero Banner */
+.shop-hero-white {
+  background: #ffffff;
+  padding: 40px 0 24px;
+  text-align: center;
+}
+
+.shop-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 14px;
+}
+
+.shop-breadcrumb a {
+  color: #333333;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.shop-breadcrumb a:hover {
+  color: #027a36;
+}
+
+.shop-breadcrumb .sep {
+  color: #aaaaaa;
+}
+
+.shop-title-large {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 52px;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+/* Category Pills (Legacy support if present) */
+.category-pills-wrap {
+  display: none;
+}
+
+/* Shop Layout */
+.shop-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 48px;
+  padding: 30px 0;
+}
+
+/* Sidebar */
+.shop-sidebar {
+  flex-shrink: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.sidebar-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.sidebar-header .close-btn {
+  display: none;
+}
+
+/* Filter Group */
+.filter-group {
+  margin-bottom: 24px;
+}
+
+.filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  padding: 4px 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #027a36;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  text-align: left;
+}
+
+.filter-btn .cat-count {
+  color: #027a36;
+  font-weight: 400;
+}
+
+.filter-btn:hover {
+  opacity: 0.8;
+}
+
+.filter-btn.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Toolbar */
+.shop-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.filter-toggle-btn {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-toggle-btn:hover {
+  border-color: #027a36;
+  color: #027a36;
+}
+
+.product-count {
+  font-size: 15px;
+  color: #555555;
+  font-weight: 400;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sort-by-select-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #555555;
+}
+
+.sort-label {
+  font-size: 14px;
+  color: #666666;
+  white-space: nowrap;
+}
+
+.sort-select {
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #222222;
+  background: #ffffff;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.sort-select:focus {
+  border-color: #027a36;
+}
+
+/* No Products */
+.no-products {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.no-products p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Load More */
+.load-more {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.load-more p {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #666666;
+}
+
+.load-progress {
+  height: 3px;
+  background: #e8e8e8;
+  border-radius: 2px;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.load-bar {
+  height: 100%;
+  background: #027a36;
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+/* ===== PRODUCTS GRID ===== */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 24px;
+}
+
+@media (max-width: 992px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 16px;
+  }
+}
+
+@media (max-width: 540px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 12px;
+  }
+}
+
+/* Sidebar Category & Filter Styling matching Shopify */
+.sidebar-block {
+  margin-bottom: 30px;
+  border-bottom: 1px dashed #e2e8f0;
+  padding-bottom: 24px;
+}
+
+.sidebar-block:last-child {
+  border-bottom: none;
+}
+
+.sidebar-block-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 16px;
+}
+
+.cat-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cat-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 15px;
+  color: #027a36;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.2s;
+  text-align: left;
+}
+
+.cat-btn:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+.cat-btn.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.cat-count {
+  color: #027a36;
+  font-weight: 400;
+}
+
+.filter-checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #444444;
+  cursor: pointer;
+}
+
+.filter-checkbox-item input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #027a36;
+  cursor: pointer;
+}
+
+/* Sidebar Overlay (mobile) */
+.sidebar-overlay {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-sidebar {
+    position: fixed;
+    left: -300px;
+    top: 0;
+    bottom: 0;
+    width: 280px;
+    background: #fff;
+    z-index: 300;
+    padding: 24px;
+    overflow-y: auto;
+    transition: left 0.35s cubic-bezier(0.4,0,0.2,1);
+    box-shadow: 4px 0 20px rgba(0,0,0,0.1);
+  }
+
+  .shop-sidebar.open {
+    left: 0;
+  }
+
+  .sidebar-header .close-btn {
+    display: block;
+  }
+
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 299;
+    backdrop-filter: blur(2px);
+  }
+
+  .filter-toggle-btn {
+    display: flex;
+  }
+}
+
+@media (max-width: 768px) {
+  .shop-title-large { font-size: 38px; }
+  .shop-layout { padding: 16px 0; }
+}
+

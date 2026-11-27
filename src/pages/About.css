@@ -1,0 +1,621 @@
+/* ===== ABOUT US PAGE ===== */
+.about-page {
+  background: #ffffff;
+  padding-bottom: 80px;
+}
+
+/* 1. Hero Banner */
+.about-hero-banner {
+  position: relative;
+  height: 380px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.about-hero-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 64px;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0 0 10px;
+  letter-spacing: -0.01em;
+}
+
+.about-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.about-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: opacity 0.2s;
+}
+
+.about-breadcrumb a:hover {
+  opacity: 0.8;
+}
+
+.about-breadcrumb .sep {
+  opacity: 0.6;
+}
+
+/* 2. Who We Are Section */
+.who-we-are-section {
+  background: #fcf9f4; /* Warm beige cream background */
+  padding: 80px 0;
+  text-align: center;
+}
+
+.who-we-are-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 24px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+  color: #666666;
+}
+
+.star-icon {
+  color: #eab308;
+  font-size: 16px;
+}
+
+.who-we-are-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #1a1a1a;
+  max-width: 960px;
+  margin: 0 auto;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.green-accent {
+  color: #027a36;
+  font-style: normal;
+}
+
+/* 3. Mission Section */
+.mission-section {
+  background: #fcf9f4;
+  padding-bottom: 80px;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.mission-card-left {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 480px;
+}
+
+.mission-card-right {
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mission-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mission-overlay-card {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  right: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 36px 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.mission-card-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0 0 14px;
+}
+
+.mission-card-text {
+  font-size: 16px;
+  color: #555555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* 4. Retail Stores & Wholesale Section */
+.retail-wholesale-section {
+  background: #ffffff;
+  padding: 0;
+}
+
+/* Full-bleed 2-col: left text | right image */
+.rw-full-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 380px;
+}
+
+.rw-text-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-content: center;
+  padding: 60px 40px 60px 80px;
+  max-width: 760px;
+}
+
+.rw-img-block {
+  overflow: hidden;
+  min-height: 380px;
+}
+
+.rw-side-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rw-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0 0 16px;
+}
+
+.rw-text {
+  font-size: 15px;
+  color: #666666;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* 5. Features Section */
+.about-features-section {
+  background: #f8faf9;
+  padding: 60px 0;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.about-features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.about-feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-feature-item img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.about-feature-item h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.about-feature-item p {
+  font-size: 13px;
+  color: #666666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* 6. Team Section (updated to 3 cols for 6 members) */
+.about-team-section {
+  padding: 80px 0 60px;
+}
+
+.team-section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 42px;
+  font-weight: 400;
+  text-align: center;
+  color: #1a1a1a;
+  margin: 0 0 50px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+}
+
+/* ===== 5. OUR STORY SECTION ===== */
+.our-story-section {
+  background: #f9f6f1;
+  padding: 80px 0 60px;
+}
+
+.our-story-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.our-story-sub {
+  font-size: 16px;
+  color: #555;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+.story-slider-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  overflow: hidden;
+  padding: 0 60px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.story-slider-viewport {
+  flex: 1;
+  overflow: hidden;
+}
+
+.story-slider-track {
+  display: flex;
+  gap: 16px;
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.story-slide {
+  flex: 0 0 calc(25% - 12px);
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  min-height: 280px;
+  background: #e8e3da;
+}
+
+.story-slide--green {
+  background: #09331a;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.story-slide--green .story-year {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 52px;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0 0 16px;
+  line-height: 1;
+}
+
+.story-text {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.story-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  min-height: 280px;
+}
+
+.story-year-overlay {
+  position: absolute;
+  bottom: 16px;
+  left: 20px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.6);
+}
+
+.story-arrow {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #09331a;
+  background: transparent;
+  color: #09331a;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+  z-index: 2;
+  line-height: 1;
+}
+
+.story-arrow:hover:not(:disabled) {
+  background: #09331a;
+  color: #fff;
+}
+
+.story-arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.story-arrow-left { margin-right: 12px; }
+.story-arrow-right { margin-left: 12px; }
+
+.story-progress-wrap {
+  max-width: 1200px;
+  margin: 24px auto 0;
+  padding: 0 60px;
+}
+
+.story-progress-bar {
+  height: 3px;
+  background: #ddd;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.story-progress-fill {
+  height: 100%;
+  background: #09331a;
+  border-radius: 2px;
+  transition: width 0.45s ease;
+}
+
+/* ===== 6. WHAT CLIENT SAYS ===== */
+.about-reviews-section {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.about-reviews-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 42px;
+  font-weight: 400;
+  color: #1a1a1a;
+  text-align: center;
+  margin: 0 0 48px;
+}
+
+.about-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.about-review-card {
+  border: 1.5px solid #e8e3da;
+  border-radius: 16px;
+  padding: 36px 32px;
+  background: #fff;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.about-review-card:hover {
+  box-shadow: 0 12px 40px rgba(9,51,26,0.1);
+  transform: translateY(-4px);
+}
+
+.about-review-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.about-review-stars {
+  color: #f4a200;
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.about-review-text {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+  margin: 0 0 20px;
+  font-style: italic;
+}
+
+.about-review-store {
+  font-size: 12px;
+  color: #09331a;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+/* ===== 7. STATS COUNTER ===== */
+.about-stats-section {
+  background: #f5f0e8;
+  padding: 80px 0;
+  border-top: 1px solid #e8e3da;
+}
+
+.about-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.about-stat-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-stat-icon svg {
+  width: 42px;
+  height: 42px;
+}
+
+.about-stat-value {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 52px;
+  font-weight: 400;
+  color: #09331a;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.about-stat-label {
+  font-size: 13px;
+  color: #888;
+  text-transform: lowercase;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1200px) {
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 1024px) {
+  .who-we-are-title { font-size: 36px; }
+  .mission-grid { grid-template-columns: 1fr; }
+  .about-reviews-grid { grid-template-columns: 1fr 1fr; }
+  .about-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .story-slide { flex: 0 0 calc(50% - 8px); }
+  .rw-full-grid { grid-template-columns: 1fr; }
+  .rw-text-block { padding: 40px; max-width: 100%; }
+  .rw-img-block { min-height: 280px; }
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .about-reviews-grid { grid-template-columns: 1fr; }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .story-slide { flex: 0 0 calc(100% - 0px); }
+}
+
+@media (max-width: 640px) {
+  .about-hero-title { font-size: 38px; }
+  .who-we-are-title { font-size: 28px; }
+  .retail-wholesale-grid { grid-template-columns: 1fr; gap: 30px; }
+  .about-stats-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .about-stat-value { font-size: 36px; }
+  .team-grid { grid-template-columns: 1fr 1fr; }
+}
+
+
+.team-member {
+  text-align: center;
+}
+
+.team-avatar {
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  aspect-ratio: 1;
+  background: #f0f0f0;
+}
+
+.team-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.team-member:hover .team-avatar img {
+  transform: scale(1.05);
+}
+
+.member-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+}
+
+.member-role {
+  font-size: 13px;
+  color: #027a36;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .who-we-are-title { font-size: 36px; }
+  .mission-grid { grid-template-columns: 1fr; }
+  .about-features-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .about-hero-title { font-size: 38px; }
+  .who-we-are-title { font-size: 28px; }
+  .retail-wholesale-grid { grid-template-columns: 1fr; gap: 30px; }
+  .about-features-grid { grid-template-columns: 1fr; }
+  .team-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,117 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Bokifa E-Commerce REST API",
+    "version": "1.0.0",
+    "description": "Official OpenAPI / Swagger documentation for Bokifa E-Commerce backend server powered by Node.js, Express, and MySQL (XAMPP)."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:5000",
+      "description": "Local Development Server"
+    }
+  ],
+  "paths": {
+    "/api/auth/register": {
+      "post": {
+        "summary": "Register a new user account",
+        "description": "Creates a new user account with name, email, phone (10 digits), password validation.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string", "example": "John Doe" },
+                  "email": { "type": "string", "example": "john@example.com" },
+                  "phone": { "type": "string", "example": "9876543210" },
+                  "password": { "type": "string", "example": "secret123" },
+                  "role": { "type": "string", "example": "user" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": { "description": "User created successfully" },
+          "400": { "description": "Validation error" }
+        }
+      }
+    },
+    "/api/auth/login": {
+      "post": {
+        "summary": "User and Admin Login",
+        "description": "Authenticates user using Email or Mobile Number. Returns JWT Token.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "emailOrPhone": { "type": "string", "example": "admin@bokifa.com" },
+                  "password": { "type": "string", "example": "admin123" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Login successful" },
+          "401": { "description": "Invalid credentials" }
+        }
+      }
+    },
+    "/api/products": {
+      "get": {
+        "summary": "Get all products",
+        "description": "Returns a list of books/products with search and category filters.",
+        "responses": {
+          "200": { "description": "List of products" }
+        }
+      },
+      "post": {
+        "summary": "Add product (Admin)",
+        "description": "Adds a new product to the catalog.",
+        "responses": {
+          "201": { "description": "Product created" }
+        }
+      }
+    },
+    "/api/payments/process": {
+      "post": {
+        "summary": "Process payment transaction",
+        "description": "Validates card/UPI details and processes electronic payments.",
+        "responses": {
+          "200": { "description": "Payment authorization response with transactionId" }
+        }
+      }
+    },
+    "/api/orders": {
+      "post": {
+        "summary": "Create order",
+        "description": "Places customer order and generates unique order number.",
+        "responses": {
+          "201": { "description": "Order recorded successfully" }
+        }
+      },
+      "get": {
+        "summary": "Get orders list",
+        "description": "Retrieves orders for user or admin overview.",
+        "responses": {
+          "200": { "description": "List of orders" }
+        }
+      }
+    },
+    "/api/admin/stats": {
+      "get": {
+        "summary": "Get Admin Dashboard Statistics",
+        "description": "Returns total revenue, order count, user count, and product count.",
+        "responses": {
+          "200": { "description": "Admin metrics overview" }
+        }
+      }
+    }
+  }
+}
